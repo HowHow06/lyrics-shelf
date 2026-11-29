@@ -33,6 +33,7 @@
 
 --- 3. 主祢真伟大 How Awesome You Are
 # 主祢真伟大 ## How Awesome You Are
+@khen-onsite-note: Keep each standalone "How awesome You are" line together with the preceding "主祢真伟大" on one onsite slide. Preserve these onsite line breaks; do not merge or reflow them. If the CLI reports overflow, generate first, then manually set the four English lines to 50pt in the PPT while keeping the Chinese lyric at the normal onsite size. This is an onsite-only special case; live may use its saved live wrapping.
 伟大奇妙神
 宇宙创造主
 在祢眼里
