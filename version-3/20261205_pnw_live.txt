@@ -19,7 +19,7 @@
 我一生敬拜祢
 ***
 ---- 祢的爱 Your Love
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":14}}}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":16}}}}
 # 祢的爱 ## Your Love
 @author:曾维宁 Winne Tzeng
 @license_id:3520156
