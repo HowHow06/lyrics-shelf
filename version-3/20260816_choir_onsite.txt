@@ -1,6 +1,6 @@
 {"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteEnglishPreset"}}
 ---- Faith to Carry On
-{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"},"content":{"main":{"text":{"fontSize":40}}}}
 # Faith to Carry On ## Faith to Carry On
 @author:Don Besig and Nancy Price
 --- Verse 1
@@ -14,7 +14,6 @@ I will never
 need to fear
 Though I may not understand
 all the things that God has planned
-{"$scope":"slide","content":{"main":{"text":{"fontSize":42}}}}
 in my heart I know I am not alone
 God will give me strength to carry on
 --- Verse 2
@@ -31,10 +30,8 @@ and my life seems torn apart
 I will find a way to rejoice each day
 God will give me hope to carry on
 --- Bridge
-{"$scope":"slide","content":{"main":{"text":{"fontSize":42}}}}
 When the storms of life surround you
 you will feel God's arms around you
-{"$scope":"slide","content":{"main":{"text":{"fontSize":40}}}}
 bringing comfort where there's sorrow
 giving hope to face tomorrow
 --- Verse 3
@@ -48,7 +45,6 @@ you will never
 need to fear
 Let each moment that you live
 be a chance to love and give
-{"$scope":"slide","content":{"main":{"text":{"fontSize":42}}}}
 If you always start with a joyful heart
 God will give you strength
 God will give you hope
