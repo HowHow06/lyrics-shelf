@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 敬拜耶稣 We Worship You, Oh Jesus
 # 敬拜耶稣 ## We Worship You, Oh Jesus
 --- Verse

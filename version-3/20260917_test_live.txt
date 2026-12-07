@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 有何神像祢 Lord, Who Is Like You
 # 有何神像祢 ## Lord, Who Is Like You
 @author:余盈盈 Sarah Yu
