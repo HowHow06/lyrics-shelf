@@ -31,7 +31,8 @@
 耶和华祂是我的神
 ***
 ---- 耶稣恩友 What a Friend We Have in Jesus Verse 1 and chorus only
-# 耶稣恩友 ## What a Friend We Have in Jesus
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteChinesePreset"},"cover":{"secondary":{"coverTitlePositionY":60}}}
+# 耶稣恩友 ## What a Friend \nWe Have in Jesus
 --- Verse 1
 耶稣是我亲爱恩友
 担当我罪与忧愁
