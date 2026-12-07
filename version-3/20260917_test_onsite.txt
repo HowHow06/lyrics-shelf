@@ -29,7 +29,7 @@
 无人能像祢
 ***
 ---- Joy In The Morning Tauren Wells
-{"general":{"useMainSectionSettings":false,"lineCountPerTextbox":3,"presetChosen":"onsiteEnglishPreset"},"content":{"main":{"text":{"fontSize":34}}}}
+{"general":{"useMainSectionSettings":false,"lineCountPerTextbox":3,"presetChosen":"onsiteEnglishPreset"},"content":{"main":{"text":{"fontSize":36}}}}
 # Joy In The Morning ## Tauren Wells
 @author:Tauren Wells, Steven Furtick, Chris Brown
 @source_url:https://genius.com/Tauren-wells-joy-in-the-morning-lyrics
