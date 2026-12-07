@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteEnglishPreset"}}
 ---- If Ye Love Me — Thomas Tallis
 # If Ye Love Me ## If Ye Love Me
 @author: Thomas Tallis
@@ -6,7 +7,7 @@
 If ye love me
 keep my commandments
 And I will pray the Father
-and he will give you another Comforter
+and he will give you another \nComforter
 that he may bide with you for ever
 e'en the Spirit of truth
 that he may bide with you for ever

@@ -29,19 +29,21 @@
 无人能像祢
 ***
 ---- Joy In The Morning Tauren Wells
-{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"}}
+{"general":{"useMainSectionSettings":false,"lineCountPerTextbox":3,"presetChosen":"onsiteEnglishPreset"},"content":{"main":{"text":{"fontSize":34}}}}
 # Joy In The Morning ## Tauren Wells
 @author:Tauren Wells, Steven Furtick, Chris Brown
 @source_url:https://genius.com/Tauren-wells-joy-in-the-morning-lyrics
 --- Verse 1
 Everything happens for a reason
 But you do not know what you do not know
+**
 And you will never have peace
 If you do not let go of tomorrow
+**
 Cause it is not even faith till
 Your plan falls apart
-But you still 
-choose to follow
+But you still choose to follow
+**
 If it does not make sense right now
 It will when it is over
 --- Chorus
@@ -50,20 +52,24 @@ There will be joy in the morning
 --- Verse 2
 Giving in to your feelings is like
 Drowning in the shallows
+**
 Oh you gotta keep believing
 Even in the middle of the unknown
-Cause grace will be there
 **
+Cause grace will be there
 When you come to the end of your rope
 And you let go
+**
 It may feel like you are going down now
 But the story is not over
+**
 --- Chorus 2
 There will be joy in the morning
 There will be joy in the morning
 --- Bridge
 If it is not good then He is not done
 No He is not done with it yet
+**
 There will be joy in the morning
 --- Ending
 There will be joy in the morning

@@ -81,8 +81,8 @@ I will put my trust in You alone
 And I will not be shaken
 ***
 ---- 诗篇23（因祢与我同在） Psalm 23 (For You Are With Me)
-{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteChinesePreset"},"cover":{"main":{"coverTitlePositionY":33,"coverTitleFontSize":75},"secondary":{"coverTitlePositionY":68}}}
-# 诗篇23\n（因祢与我同在） ## Psalm 23 (For You Are With Me)
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteChinesePreset"},"cover":{"main":{"coverTitlePositionY":28,"coverTitleFontSize":75},"secondary":{"coverTitlePositionY":70}}}
+# 诗篇23\n（因祢与我同在）  ## Psalm 23 \n(For You Are With Me)
 @author:Wendy Liew
 @source_url:https://youtu.be/RKiq2FFADFM
 --- Verse 1

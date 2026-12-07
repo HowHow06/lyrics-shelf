@@ -1,4 +1,6 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteEnglishPreset"}}
 ---- Faith to Carry On
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
 # Faith to Carry On ## Faith to Carry On
 @author:Don Besig and Nancy Price
 --- Verse 1
