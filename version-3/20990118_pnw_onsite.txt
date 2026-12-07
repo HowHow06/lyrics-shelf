@@ -1,0 +1,86 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteChinesePreset"}}
+---- 祢的爱 Your Love
+# 祢的爱 ## Your Love
+@author:曾维宁 Winne Tzeng
+@license_id:3520156
+@license_provider:CCLI
+@source_url:https://youtu.be/uOtZygZLOPg
+--- Verse
+祢创造宇宙万物
+统管一切所有
+但祢却关心我的需要
+了解我的感受
+祢手铺陈天上云彩
+打造永恒国度
+但这双手却甘心为我
+忍受彻骨钉伤苦痛
+--- Pre-Chorus
+祢公义审判万民
+圣洁光照全地
+但祢却一再赐恩典
+一再施怜悯
+给我机会
+回转向祢
+--- Chorus
+祢的爱如此温柔
+超乎我心所想
+这样大有能力的主
+竟捧我在手掌心上
+祢的爱如此深切
+我知我无以报答
+但愿倒空我的生命
+学习祢谦卑的样式
+背起我自己的
+十字架
+***
+---- Great Are You Lord
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"},"content":{"main":{"text":{"fontSize":40}}}}
+# Great Are You Lord
+@author:David Leonard, Jason Ingram, Leslie Jordan
+@license_id:6460220
+@license_provider:CCLI
+@source_url:https://pnwchords.com/great-are-you-lord-all-sons-daughters/
+--- Verse
+You give life You are love
+You bring light to the darkness
+You give hope You restore
+Every heart that is broken
+--- Pre-Chorus
+Great are You Lord
+--- Chorus
+Its Your breath in our lungs
+So we pour out our praise
+We pour out our praise
+Its Your breath in our lungs
+So we pour out our praise to You only
+--- Bridge
+All the earth will shout Your praise
+Our hearts will cry these bones will sing
+Great are You Lord
+***
+---- 我的救赎者活着 My Redeemer Lives
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteChinesePreset"},"content":{"main":{"text":{"fontSize":58}}}}
+# 我的救赎者活着 ## My Redeemer Lives
+@author:万美兰 Marlene Wan, 游智婷 Sandy Yu
+@license_id:3519181
+@license_provider:CCLI
+@source_url:https://chinasundayschool.wordpress.com/2021/09/14/%E6%88%91%E7%9A%84%E6%95%91%E8%B5%8E%E8%80%85%E6%B4%BB%E7%9D%80-my-redeemer-lives-chinese-hymn-english-lyrics/
+--- Verse
+我知道我的救赎者活着
+祂是永活的主
+当我在深谷迷失时
+祂领我走正义路
+我知道我的救赎者活着
+祂是永活的主
+当我在旷野孤独时
+祂伴我作我的灯
+--- Chorus
+我知道我的救赎者永远活着
+我心不再忧虑
+我要在每一个日夜中
+领受祂的丰盛之爱
+我知道我的救赎者永远活着
+我灵不再沉睡
+当号角响起的那一天
+我将见祂荣光之面
+***
