@@ -1,5 +1,8 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 当转眼仰望耶稣 Turn Your Eyes Upon Jesus (verse 1 2 and chorus only)
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":16}}}}
 # 当转眼仰望耶稣 ## Turn Your Eyes Upon Jesus
+@khen-allow: TEXT_NEAR_BOUNDARY -- Howard chose pinyin at 16 pt on 2026-12-07; one line stays close to the bar edge
 @author:Helen H. Lemmel
 @source_url:https://www.zanmei.ai/song/23333.html
 @translate:歐讚音樂製作 OmniPro Music
@@ -53,6 +56,7 @@ In the light of His glory and grace
 荣耀光中 单单仰望祢
 ***
 ---- 愿祢国度降临 When Your Kingdom Comes
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"main":{"text":{"fontSize":29}},"secondary":{"text":{"fontSize":17}}}}
 # 愿祢国度降临 ## When Your Kingdom Comes
 @author:余盈盈 Sarah Yu
 @license_id:7125290
