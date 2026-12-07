@@ -1,5 +1,6 @@
 {"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 神的良善荣美（新店版） Goodness of God
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 神的良善荣美 ## Goodness of God
 --- Verse 1
 我深爱祢 祢的怜悯永不改变
@@ -92,7 +93,7 @@ This is our cry, Your Kingdom come
 诸天要赞美 众山要欢呼
 ***
 ---- I Thank God
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"},"content":{"main":{"text":{"fontSize":25}}}}
 # I Thank God
 @source_url:https://pnwchords.com/i-thank-god-maverick-city-music-upperroom/
 --- Verse 1
@@ -129,6 +130,7 @@ Hell lost another one
 I am free, I am free, I am free
 ***
 ---- 不动摇的信心 Unshakeable Faith
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 不动摇的信心 ## Unshakeable Faith
 --- Verse
 主 赐给我 不动摇的信心

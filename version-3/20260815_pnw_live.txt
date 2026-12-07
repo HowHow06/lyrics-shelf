@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 我们成为一家人 We're Becoming a Family
 # 我们成为一家人 ## We're Becoming a Family
 @author:陈逸豪
@@ -45,6 +46,7 @@
 让我们的心 向神敞开
 ***
 ---- 我的心祢要称颂耶和华 Praise The Lord, O My Soul
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"main":{"text":{"fontSize":29}}}}
 # 我的心祢要称颂耶和华 ## Praise The Lord, O My Soul
 @author:林良真 Tracie Lin 游智婷 Sandy Yu
 @license_id:2519291

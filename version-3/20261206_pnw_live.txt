@@ -1,4 +1,6 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 我们欢迎君王降临 We Long to Meet
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":16}}}}
 # 我们欢迎君王降临 ## We Long to Meet
 --- Verse
 宇宙的中心 耶稣 世界的中心 耶稣
@@ -33,6 +35,7 @@
 主我敬拜 主我敬拜祢
 ***
 ---- 主祷文 The Lord's Prayer 赞美之泉
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 主祷文 ## The Lord's Prayer
 @author:Stream of Praise Music
 @license_id:3636851

@@ -17,6 +17,7 @@
 让我们的心 向神敞开
 ***
 ---- 我全然献上 This Is My Offering
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"main":{"text":{"fontSize":29}},"secondary":{"text":{"fontSize":17}}}}
 # 我全然献上 ## This Is My Offering
 @author:曾祥怡 Grace Tseng
 @license_id:7218295
@@ -36,6 +37,7 @@
 世界就在后头 我选择耶稣跟随不回头
 ***
 ---- 这是我们的敬拜 This Is Our Worship
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 这是我们的敬拜 ## This Is Our Worship
 @author:郑懋柔 Tiffany M. Cheng 游智婷 Sandy Yu
 @license_id:7279082

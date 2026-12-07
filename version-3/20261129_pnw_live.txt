@@ -26,7 +26,7 @@
 都是阿们
 ***
 ---- Holy Forever 
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"},"content":{"main":{"text":{"fontSize":25}}}}
 # Holy Forever
 --- Verse 1
 A thousand generations falling down in worship

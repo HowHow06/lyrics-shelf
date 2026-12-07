@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 祢真伟大 How Great Thou Art
 # 祢真伟大 ## How Great Thou Art
 --- Verse 1
@@ -46,6 +47,7 @@
 上帝是王天地同唱 歌声充满万方
 ***
 ---- Nothing but the Blood of Jesus
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"},"content":{"main":{"text":{"fontSize":25}}}}
 # Nothing but the Blood of Jesus
 --- Verse 1
 What can wash away my sin

@@ -1,4 +1,6 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 主祷文 The Lord's Prayer 赞美之泉
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 主祷文 ## The Lord's Prayer
 @author:Stream of Praise Music
 @license_id:3636851

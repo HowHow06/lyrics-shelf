@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 住在祢里面 Abiding In You
 # 住在祢里面 ## Abiding In You
 --- Verse
@@ -29,6 +30,7 @@
 永不离弃 一生常相伴
 ***
 ---- Build My Life
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
 # Build My Life ## Build My Life
 @source_url:https://youtu.be/Z32HiCoFzlU
 --- Verse 1

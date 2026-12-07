@@ -63,7 +63,7 @@ Forever I'll love You forever I'll stand
 Nothing compares to the promise I have in You
 ***
 ---- How great is our God
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"},"content":{"main":{"text":{"fontSize":25}}}}
 # How great is our God
 --- Verse 1
 The splendor of a king Clothed in majesty

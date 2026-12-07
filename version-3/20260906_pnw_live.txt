@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 祢是我的一切 You Are My All In All
 # 祢是我的一切 ## You Are My All In All
 --- Verse 1
@@ -52,7 +53,7 @@
 我要定睛仰望 仰望祢荣光
 ***
 ---- 耶稣 超乎万名的名 Jesus, The Name Above All Names
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 耶稣 超乎万名的名 ## Jesus, The Name Above All Names
 @author:林显荣 Alex Lin、马筝 Katrina Ma、张哲轩 Jerry Chang、蔡佳灵 Charis Chua、刘蓉琪 Lily Liu
 --- Verse 1

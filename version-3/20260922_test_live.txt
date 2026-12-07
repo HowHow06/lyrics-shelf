@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 全然为祢 With All I Am
 # 全然为祢 ## With All I Am
 @author: Hillsong United
@@ -16,6 +17,7 @@
 主我敬拜 主我敬拜祢
 ***
 ---- 云上太阳 The Sun Above the Clouds
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 云上太阳 ## The Sun Above the Clouds
 @author: 吴幸肃、巫靖茹
 @source_url: https://www.zanmei.ai/song/243.html

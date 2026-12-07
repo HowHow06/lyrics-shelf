@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 将天敞开 Open Heaven
 # 将天敞开 ## Open Heaven
 --- Verse
@@ -16,6 +17,7 @@
 神就在这里 我们欢迎祢
 宝座前 敬拜不停息
 ---- Segala Puji Syukur All Our Praise
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
 # Segala Puji Syukur ## All Our Praise
 @author:Niko Njotorahardjo
 @source_url:https://lirik.kapanlagi.com/artis/lagu-rohani/segala-puji-syukur/
@@ -49,6 +51,7 @@ Soraklah Haleluya, Haleluya
 有权威荣光 有恩典慈爱
 是昔在今在永在的神
 ---- Give Me Jesus
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
 # Give Me Jesus ## UPPERROOM
 @author:Abbie Gamboa Camaryn Avers Gabriel Gamboa Oscar Gamboa African American Spiritual
 @source_url:https://pnwchords.com/give-me-jesus-upperroom/

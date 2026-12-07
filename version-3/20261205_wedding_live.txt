@@ -19,6 +19,7 @@
 我一生敬拜祢
 ***
 ---- 祢的爱 Your Love
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":16}}}}
 # 祢的爱 ## Your Love
 @author:曾维宁 Winne Tzeng
 @license_id:3520156
@@ -62,7 +63,7 @@ Forever I'll love You forever I'll stand
 Nothing compares to the promise I have in You
 ***
 ---- How great is our God
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"},"content":{"main":{"text":{"fontSize":25}}}}
 # How great is our God
 --- Verse 1
 The splendor of a king Clothed in majesty

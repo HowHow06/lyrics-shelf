@@ -50,6 +50,7 @@
 祢再次将我更新
 ***
 ---- 献上自己为祭 Offer Myself as a Sacrifice
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 献上自己为祭 ## Offer Myself as a Sacrifice
 --- Verse
 献上自己为祭 完全降服于祢

@@ -1,3 +1,4 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 这里有荣耀 Glory
 # 这里有荣耀 ## Glory
 @author:郑懋柔, 游智婷
@@ -37,6 +38,7 @@
 求祢满足 我的渴慕 愿紧跟随我救主
 ***
 ---- 我心喜乐满溢 Bahagiaku Penuh
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 我心喜乐满溢 ## Bahagiaku Penuh
 @author:沙仑玫瑰教会 GMS Live
 @source_url:https://youtu.be/1ENz9LHkp-0
@@ -51,6 +53,7 @@
 在祢同在里 我心喜乐满溢
 ***
 ---- 祢的爱 Your Love
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":16}}}}
 # 祢的爱 ## Your Love
 @author:曾维宁 Winne Tzeng
 @license_id:3520156

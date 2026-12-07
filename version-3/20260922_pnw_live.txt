@@ -1,4 +1,6 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- 云上太阳 The Sun Above the Clouds
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 云上太阳 ## The Sun Above the Clouds
 @author: 吴幸肃、巫靖茹
 @source_url: https://www.zanmei.ai/song/243.html
@@ -12,6 +14,7 @@
 云上太阳 它总不改变 哈啊 它不改变
 ***
 ---- 我全然献上 This Is My Offering
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"secondary":{"text":{"fontSize":17}}}}
 # 我全然献上 ## This Is My Offering
 --- Verse
 像亚伯拉罕献上以撒 我生命挚爱都献给祢
