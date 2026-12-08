@@ -1,6 +1,5 @@
-{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveEnglishPreset"}}
 ---- If Ye Love Me — Thomas Tallis
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
 # If Ye Love Me ## If Ye Love Me
 @author: Thomas Tallis
 @source_url: user-provided lyrics
