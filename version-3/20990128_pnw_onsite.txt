@@ -1,0 +1,16 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteChinesePreset"}}
+---- Amazing Grace
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"}}
+# Amazing Grace
+--- Verse 1
+{"$scope":"slide","content":{"main":{"text":{"fontSize":43}}}}
+Amazing grace how sweet the sound
+That saved a wretch like me
+I once was lost but now am found
+Was blind but now I see
+--- Verse 2
+The Lord has promised good to me
+His word my hope secures
+He will my shield and portion be
+As long as life endures
+***
