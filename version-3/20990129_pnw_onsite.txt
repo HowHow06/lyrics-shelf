@@ -1,0 +1,99 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteChinesePreset"}}
+---- 让赞美飞扬 Let Praise Arise
+# 让赞美飞扬 ## Let Praise Arise
+@author:陈学明 Steven Chen 洪启元 Chuck Hong 游智婷 Sandy Yu
+@license_id:3518993
+@license_provider:CCLI / Stream of Praise Music / BMI
+@source_url:https://youtu.be/LAokJhXevr8
+--- Verse
+在这美丽的时刻
+我们相聚在一起
+神的爱拥抱着我们
+神的灵充满这地
+当称谢进入祢的门
+当赞美进入祢的院
+击鼓跳舞扬声欢呼
+凡有气息都要赞美祢
+--- Chorus
+让赞美从四处响起
+让音符在空中飞舞
+让我们的心
+向神敞开
+让赞美从四处响起
+让音符在空中飞舞
+让我们的心
+向神敞开
+***
+---- 全然为祢 With All I Am
+# 全然为祢 ## With All I Am
+@author: Hillsong United
+@source_url: local lyrics-shelf version-2/20241128/new 43.txt
+--- Verse 1
+我将生命交在祢手中
+献上一切给祢主
+我的世界全在祢手里
+我属于祢到永远
+--- Chorus
+耶稣我心相信祢
+耶稣我心属于祢
+活着全都为了祢
+歌唱也为了祢
+全然为祢
+--- Verse 2
+与你同行到天涯海角
+不论悲喜我信靠祢
+主我愿意活出祢旨意
+活出祢应许到永远
+--- Bridge
+主我敬拜
+主我敬拜祢
+***
+---- 10000 Reasons
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"}}
+# 10000 Reasons
+--- Chorus
+Bless the Lord, O my soul
+O my soul
+worship His holy Name
+Sing like never before
+O my soul
+I’ll worship Your holy Name
+--- Verse 1
+The sun comes up
+it’s a new day dawning
+**
+It’s time to sing 
+Your song again
+**
+Whatever may pass 
+and whatever lies before me
+**
+Let me be singing 
+when the evening comes
+**
+--- Verse 2
+You’re rich in love 
+And You’re slow to anger
+**
+Your Name is great 
+and Your heart is kind
+**
+For all Your goodness 
+I will keep on singing
+**
+Ten thousand reasons 
+for my heart to find
+**
+--- Verse 3
+And on that day 
+when my strength is failing
+**
+The end draws near 
+and my time has come
+**
+Still my soul sings 
+Your praise unending
+**
+Ten thousand years 
+and then forevermore
+***
