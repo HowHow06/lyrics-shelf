@@ -1,0 +1,47 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
+---- 无人能像祢 No One Like You
+# 无人能像祢 ## No One Like You
+@author:Lenny LeBlanc
+@source_url:https://youtu.be/bb4udgW5Z-U
+--- Verse
+无人能像祢 惟有祢能摸着我灵深处
+我虽用尽一生来追求 哦主 无人能像祢
+--- Chorus
+祢的怜悯如江河涌流 祢的手充满医治
+受苦者在祢怀里得安息 无人能像祢
+***
+---- Forever YHWH
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
+# Forever YHWH
+@author:Steven Furtick, Brandon Lake, Pat Barrett, Chris Brown
+@license_id:7188355
+@license_provider:CCLI
+@source_url:https://youtu.be/e9eE65QXPvc
+--- Verse 1
+Adonai Elohim
+Great I Am Lives in me
+--- Verse 2
+El Shaddai Prince of Peace
+Emmanuel Here with me
+--- Pre-Chorus
+Your Name is great And greatly to be praised
+--- Chorus
+Worthy You were Worthy You are
+Worthy You will be forever Yahweh
+***
+---- 十字架 The Cross
+# 十字架 ## The Cross
+--- Verse
+耶稣背负十架 为我担当过犯
+毫无保留为我 舍命在十架上
+祢受鞭伤 我得医治
+祢受刑罚 我得自由释放
+--- Chorus
+十字架 十字架 耶稣以爱覆盖我
+十字架 十字架 祢宝血为我流下
+十字架 十字架 我得救赎的记号
+十字架 十字架 是我永远的荣耀
+--- Tag
+十字架 十字架 永是我的荣耀
+我众罪都洗清洁 唯靠耶稣宝血
+***
