@@ -14,6 +14,25 @@
 受苦者在祢怀里得安息
 无人能像祢
 ***
+---- There Is None Like You
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"}}
+# There Is None Like You
+@author:Lenny LeBlanc
+@source_url:https://pnwchords.com/there-is-none-like-you-lenny-leblanc/
+--- Verse
+There is none like You
+No one else can touch
+My heart like You do
+I could search
+For all eternity long and find
+There is none like You
+--- Chorus
+Your mercy flows like a river wide
+And healing comes from Your hands
+{"$scope":"slide","content":{"main":{"text":{"fontSize":40}}}}
+Suffering children are safe in Your arms
+There is none like You
+***
 ---- Forever YHWH
 {"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"}}
 # Forever YHWH
