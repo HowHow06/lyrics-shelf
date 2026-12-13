@@ -1,6 +1,6 @@
 {"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteChinesePreset"}}
----- 无人能像祢 No One Like You
-# 无人能像祢 ## No One Like You
+---- 无人能像祢 There Is None Like You
+# 无人能像祢 ## There Is None Like You
 @author:Lenny LeBlanc
 @source_url:https://youtu.be/bb4udgW5Z-U
 --- Verse
