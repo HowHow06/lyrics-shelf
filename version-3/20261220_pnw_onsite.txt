@@ -1,26 +1,20 @@
 {"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteChinesePreset"}}
----- 救主已降生 A Saviour Is Born
-# 救主已降生 ## A Saviour Is Born
-@author:韩瀞珮 Ariel Han、黄勰哲 Joel Wong、林圣凯 Victor Lim、郑欣宜 Tey Theresa、Szian Cheong 章思贤、David Ooi 黄隽豪
-@source_url:https://youtu.be/HelyirjErxA
+---- 祢是荣耀的君王 You Are The King Of Glory
+# 祢是荣耀的君王 ## You Are The King Of Glory
 --- Verse
-普天欢唱齐宣扬
-全地迎接大君王
-耶稣基督弥赛亚
-救主带来新希望
---- Pre-Chorus
-从天上 到地上
-拥戴祂作王
-祂拯救 祂释放
-祂坐着为王
+祢是荣耀的君王 
+祢是和平之主 
+祢是天地万有主宰 
+惟有祢圣洁公义 
+天使都向祢跪下 
+敬拜尊崇祢 
+因为 在祢有永生之道 
+祢是主耶稣基督 
 --- Chorus
-救主耶稣已降生
-天使高唱哈利路亚
-在至高处荣耀归于神
-救主耶稣已降生
-万民高唱哈利路亚
-在地上愿平安
-归于祂喜悦的人
+和散那归于大卫的子孙
+和散那归于万王之王
+愿荣耀归于至高神 
+耶稣是弥赛亚 
 ***
 ---- 耶稣基督是主 Jesus Christ Is Lord
 # 耶稣基督是主 ## Jesus Christ Is Lord
@@ -56,23 +50,6 @@
 耶稣基督祂是主
 哈利路亚 哈利路亚
 耶稣基督祂是主
-***
----- 祢是荣耀的君王 You Are The King Of Glory
-# 祢是荣耀的君王 ## You Are The King Of Glory
---- Verse
-祢是荣耀的君王 
-祢是和平之主 
-祢是天地万有主宰 
-惟有祢圣洁公义 
-天使都向祢跪下 
-敬拜尊崇祢 
-因为 在祢有永生之道 
-祢是主耶稣基督 
---- Chorus
-和散那归于大卫的子孙
-和散那归于万王之王
-愿荣耀归于至高神 
-耶稣是弥赛亚 
 ***
 ---- 我们欢庆圣诞 We Rejoice This Christmas
 # 我们欢庆圣诞 ## We Rejoice This Christmas
