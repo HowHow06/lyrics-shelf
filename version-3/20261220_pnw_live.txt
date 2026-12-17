@@ -20,14 +20,10 @@
 --- Verse 1
 因为祂是万王之王 因为祂是万主之主
 唯有祂从死里复活 我要敬拜祂
-因为祂是万王之王 因为祂是万主之主
-唯有祂从死里复活 我要敬拜祂
 --- Chorus
 万膝要跪拜 万口要承认 耶稣基督祂是主
 万膝要跪拜 万口要承认 耶稣基督祂是主
 --- Verse 2
-高唱荣耀哈利路亚 欢呼荣耀哈利路亚
-祂是我的主 我的王 我要敬拜祂
 高唱荣耀哈利路亚 欢呼荣耀哈利路亚
 祂是我的主 我的王 我要敬拜祂
 --- Chorus 2
@@ -35,22 +31,22 @@
 哈利路亚 哈利路亚 耶稣基督祂是主
 ***
 ---- 我们欢庆圣诞 We Rejoice This Christmas
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"main":{"text":{"fontSize":29}},"secondary":{"text":{"fontSize":16}}}}
 # 我们欢庆圣诞 ## We Rejoice This Christmas
 @author:郑懋柔 Tiffany M. Cheng、游智婷 Sandy Yu
 @license_id:7273430
 @license_provider:CCLI / Stream of Praise Music / BMI
 @source_url:https://youtu.be/ZdWKh-ooKHc
 --- Verse
+{"$scope":"slide","content":{"main":{"text":{"fontSize":29}},"secondary":{"text":{"fontSize":16}}}}
 有一个婴孩为我们降生 宝贵神爱子降世为人
 祢的名字为和平的君王
 以马内利 如此靠近我们
 --- Pre-Chorus
-祢的名称为奇妙策士全能神 以爱环绕我们
-将平安赐给祢所爱的人
+祢的名称为奇妙 策士全能神
+以爱环绕我们 将平安赐给祢所爱的人
 --- Chorus
 我们欢庆圣诞 神儿子为你我而来
-以马内利 神与我们同在 我们敬拜耶稣
-祢是恩典 祢是救赎 将盼望和平安赐下
-爱我们不计较任何代价
+以马内利 神与我们同在
+我们敬拜耶稣 祢是恩典 祢是救赎
+将盼望和平安赐下 爱我们不计较任何代价
 ***
