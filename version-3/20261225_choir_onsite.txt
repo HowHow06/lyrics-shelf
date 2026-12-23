@@ -5,10 +5,13 @@
 @author:Benjamin Harlan
 @source_url:https://www.halleonard.com/product/8740680/christmas-canticles
 --- Prelude
+{"$scope":"slide","preset":"onsiteEnglishPreset"}
 Gloria in excelsis Deo
 Gloria in excelsis Deo
+{"$scope":"slide","preset":"onsiteEnglishPreset"}
 Gloria in excelsis Deo
 Gloria in excelsis 
+{"$scope":"slide","preset":"onsiteEnglishPreset"}
 in excelsis in excelsis
 in excelsis Deo
 --- Verse 1

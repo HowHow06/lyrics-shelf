@@ -1,12 +1,15 @@
 {"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
 ---- Choir - Christmas Canticles - Introit and Processional
-{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"main":{"text":{"fontSize":24}}}}
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"}}
 # Christmas Canticles ## Introit and Processional
 @author:Benjamin Harlan
 @source_url:https://www.halleonard.com/product/8740680/christmas-canticles
 --- Prelude
+{"$scope":"slide","preset":"liveEnglishPreset"}
 Gloria in excelsis Deo Gloria in excelsis Deo
-Gloria in excelsis Deo Gloria in excelsis Deo
+{"$scope":"slide","preset":"liveEnglishPreset"}
+Gloria in excelsis Deo Gloria in excelsis
+{"$scope":"slide","preset":"liveEnglishPreset"}
 in excelsis in excelsis in excelsis Deo
 --- Verse 1
 齐来崇主信徒 快乐又欢欣
@@ -58,5 +61,5 @@ Gloria Hosanna in excelsis
 起来万国众生灵 响应诸天歌颂声
 加入天军传喜讯 基督生于伯利恒
 听啊天使高声唱 荣耀归于新生王
-归于新生王
+归新生王
 ***
