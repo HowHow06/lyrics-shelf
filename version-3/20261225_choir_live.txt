@@ -1,0 +1,62 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"liveChinesePreset"}}
+---- Choir - Christmas Canticles - Introit and Processional
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"},"content":{"main":{"text":{"fontSize":24}}}}
+# Christmas Canticles ## Introit and Processional
+@author:Benjamin Harlan
+@source_url:https://www.halleonard.com/product/8740680/christmas-canticles
+--- Prelude
+Gloria in excelsis Deo Gloria in excelsis Deo
+Gloria in excelsis Deo Gloria in excelsis Deo
+in excelsis in excelsis in excelsis Deo
+--- Verse 1
+齐来崇主信徒 快乐又欢欣
+齐来 一齐来同上伯利恒
+来朝见圣婴 天使王已降生
+齐来虔诚同崇拜 齐来虔诚同崇拜
+齐来虔诚同崇拜 主基督
+--- Verse 2
+我众来欢迎 救主生于今晨
+天人诸荣耀 全归主一身
+大哉父本像 藉圣子来显明
+齐来虔诚同崇拜 齐来虔诚同崇拜
+齐来虔诚同崇拜 主基督 主基督
+***
+---- Choir - Christmas Canticles - Suite I: The Announcement
+{"general":{"useMainSectionSettings":false,"presetChosen":"liveChinesePreset"}}
+# Suite I: ## The Announcement
+@author:Benjamin Harlan
+@source_url:https://www.halleonard.com/product/8740680/christmas-canticles
+--- 1. How Great Our Joy!
+夜间儆醒 看守羊群 天使传来欢乐喜讯
+极大欢欣 大欢欣
+赞美我主 高高在上
+--- 2. As Lately We Watched
+我们整夜儆醒 看守众群羊
+天边一颗星 充满祂荣光
+漫漫长夜 天使高唱
+喜乐诗歌 宣告新生王诞生
+世上哪有如此美善的君王
+慈母马利亚显得柔顺安康
+蒙福时光 欢乐清晨
+因救主基督今日已经降生
+--- 3. Ding Dong! Merrily on High
+{"$scope":"slide","content":{"secondary":{"text":{"fontSize":15}}}}
+叮当 快乐钟声响 钟声空中响叮当
+叮当 天空已回响 天使欢乐的歌唱
+Gloria Hosanna in excelsis
+Gloria Hosanna in excelsis
+即使在地上 教堂钟楼声响亮
+无论你我在何方 得听人们高声唱
+Gloria Hosanna in excelsis
+--- 4. Joy to the World
+普世欢腾 救主下降 大地接祂君王
+惟愿众心预备地方 诸天万物歌唱
+诸天万物歌唱 诸天 诸天万物歌唱
+--- 5. Hark! The Herald Angels Sing
+听啊天使高声唱 荣耀归于新生王
+天人从此大融洽 地上平安人蒙恩
+起来万国众生灵 响应诸天歌颂声
+加入天军传喜讯 基督生于伯利恒
+听啊天使高声唱 荣耀归于新生王
+归于新生王
+***
