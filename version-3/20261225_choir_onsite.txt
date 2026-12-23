@@ -47,12 +47,14 @@ in excelsis Deo
 赞美我主
 高高在上
 --- 2. As Lately We Watched
-{"$scope":"slide","content":{"secondary":{"text":{"fontSize":27}}}}
-我们整夜儆醒 看守众群羊
-天边一颗星 充满祂荣光
-{"$scope":"slide","content":{"secondary":{"text":{"fontSize":30}}}}
-漫漫长夜 天使高唱
-喜乐诗歌 宣告新生王诞生
+我们整夜儆醒 
+看守众群羊
+天边一颗星 
+充满祂荣光
+漫漫长夜 
+天使高唱
+喜乐诗歌 
+宣告新生王诞生
 世上哪有如此美善的君王
 慈母马利亚显得柔顺安康
 蒙福时光 欢乐清晨
@@ -90,5 +92,5 @@ Hosanna in excelsis
 基督生于伯利恒
 听啊天使高声唱
 荣耀归于新生王
-归于新生王
+归新生王
 ***
