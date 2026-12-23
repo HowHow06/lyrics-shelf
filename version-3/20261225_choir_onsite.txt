@@ -5,13 +5,13 @@
 @author:Benjamin Harlan
 @source_url:https://www.halleonard.com/product/8740680/christmas-canticles
 --- Prelude
-{"$scope":"slide","preset":"onsiteEnglishPreset"}
+{"$scope":"slide","preset":"onsiteEnglishPreset","content":{"main":{"text":{"fontSize":48}}}}
 Gloria in excelsis Deo
 Gloria in excelsis Deo
-{"$scope":"slide","preset":"onsiteEnglishPreset"}
+{"$scope":"slide","preset":"onsiteEnglishPreset","content":{"main":{"text":{"fontSize":48}}}}
 Gloria in excelsis Deo
 Gloria in excelsis 
-{"$scope":"slide","preset":"onsiteEnglishPreset"}
+{"$scope":"slide","preset":"onsiteEnglishPreset","content":{"main":{"text":{"fontSize":48}}}}
 in excelsis in excelsis
 in excelsis Deo
 --- Verse 1
@@ -67,14 +67,17 @@ in excelsis Deo
 钟声空中响叮当
 叮当 天空已回响
 天使欢乐的歌唱
+{"$scope":"slide","preset":"onsiteEnglishPreset","content":{"main":{"text":{"fontSize":48}}}}
 Gloria
 Hosanna in excelsis
+{"$scope":"slide","preset":"onsiteEnglishPreset","content":{"main":{"text":{"fontSize":48}}}}
 Gloria
 Hosanna in excelsis
 即使在地上
 教堂钟楼声响亮
 无论你我在何方
 得听人们高声唱
+{"$scope":"slide","preset":"onsiteEnglishPreset","content":{"main":{"text":{"fontSize":48}}}}
 Gloria
 Hosanna in excelsis
 --- 4. Joy to the World
