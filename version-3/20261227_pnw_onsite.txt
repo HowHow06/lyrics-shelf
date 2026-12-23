@@ -90,7 +90,8 @@
 --- Chorus
 和散那 和散那
 和平君王 与我们同住
-和散那 和散那
+和散那 
+和散那
 哈利路亚
 荣耀归与至高真神
 --- Bridge
@@ -102,5 +103,6 @@
 ---- 天使歌唱在高天 Angels We Have Heard on High (ending line only)
 # 天使歌唱在高天 ## Angels We Have Heard on High
 --- Ending
-荣耀荣耀 荣耀归至高神
+荣耀荣耀 
+荣耀归至高神
 ***
