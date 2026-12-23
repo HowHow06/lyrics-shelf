@@ -1,0 +1,106 @@
+{"general":{"useDifferentSettingForEachSection":true,"presetChosen":"onsiteChinesePreset"}}
+---- 在祢宝座前 Before Your Throne
+# 在祢宝座前 ## Before Your Throne
+--- verse
+在祢宝座前 
+我献上我的敬拜
+我高举双手 
+扬声敬拜
+愿救恩 
+归与宝座上的神
+在祢宝座前 
+众天使俯伏敬拜
+让万国万邦 
+在天上说
+愿救恩 
+归与宝座上的神
+--- chorus
+哈利路亚 哈利路亚 
+哈利路亚 哈利路亚
+救恩 荣耀 
+都归与我们的神
+哈利路亚 哈利路亚 
+哈利路亚 哈利路亚
+颂赞 权能 
+都归与我们的神
+直到永永远远
+***
+---- 有一位婴孩 A Child is Given
+{"general":{"useMainSectionSettings":false,"presetChosen":"onsiteChinesePreset"},"content":{"secondary":{"text":{"fontSize":30}},"main":{"text":{"fontSize":56}}}}
+# 有一位婴孩 ## A Child is Given
+@author:马振龙 / Paul Niednagel
+@source_url:https://youtu.be/DCIJWcU3Ie0
+--- Verse 1
+受捆的心灵宣告被释放
+绝望的人今日得着盼望
+心中的忧愁被化为欢乐
+迷失的人现在有方向
+--- Verse 2
+罪恶重担今后不再承担
+神开道路我们得着赦免
+以马内利神与我们同在
+天使欢呼万物来颂扬
+--- Chorus
+有一位婴孩为我们而生
+真神的儿子赐给我们
+祂来掌权 祂做王至到永远
+施行公义带来平安
+祂名是奇妙 伟大的策士
+永在的父 全能真神
+合利路亚 祂是和平君王
+耶稣基督我们的神 今日降生
+***
+---- 是为了爱 It’s All For Love
+# 是为了爱 ## It’s All For Love
+--- verse
+平安君王 
+谦卑来到世上
+明亮晨星 
+照亮渴望的心
+小小婴孩 
+是尊贵的君王
+耶稣降生 
+带来爱和盼望
+--- chorus
+是为了爱 亲爱耶稣 
+降生在马槽
+是为了爱 背负重担 
+让我得平安
+谢谢天父 
+赐下生命的礼物
+谢谢耶稣 
+以爱带来救赎
+--- bridge
+我们敬拜 亲爱耶稣 
+祢就是爱和平安
+充满感恩 欢庆圣诞
+因为耶稣为拥抱我而来
+***
+---- 和散那 Hosanna
+# 和散那 ## Hosanna
+@author:郑懋柔 Tiffany M. Cheng、游智婷 Sandy Yu
+@license_id:7218298
+@license_provider:CCLI / Stream of Praise Music / BMI
+@source_url:https://www.youtube.com/watch?v=KKVS1EMMfxQ
+--- Verse
+凡有气息 荣耀敬拜祢
+地上平安 归与祂喜悦的人
+以马内利 神与我们同在
+耶稣 以恩典代替咒诅
+--- Chorus
+和散那 和散那
+和平君王 与我们同住
+和散那 和散那
+哈利路亚
+荣耀归与至高真神
+--- Bridge
+天使天军 齐声赞美
+哈利路亚
+天使天军 齐声赞美
+哈利路亚
+***
+---- 天使歌唱在高天 Angels We Have Heard on High (ending line only)
+# 天使歌唱在高天 ## Angels We Have Heard on High
+--- Ending
+荣耀荣耀 荣耀归至高神
+***
