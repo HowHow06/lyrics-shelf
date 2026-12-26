@@ -54,42 +54,30 @@
 荣耀光中
 单单仰望祢
 ***
----- 更新我心意 Change My Heart, O God
+---- 更新我心意 Change My Heart, O God (Regular version) 
 # 更新我心意 ## Change My Heart, O God
 --- Verse
-更新我心意 使它永真诚
-更新我心意 使我能像祢
-更新我心意 使它永真诚
-更新我心意 使我能像祢
-祢是那陶匠 我是泥土
-陶我塑造我 这是我恳求
-求主鉴察 知道我的心思
-求救主试炼 知道我意念
-一切私欲
-贪恋 自义 骄傲
-如今全降服主
-求主同住
-祢是那陶匠 我是泥土
-陶我塑造我 这是我恳求
-更新我心意 使它永真诚
-更新我心意 使我能像祢
+更新我心意 
+使我能像祢
+更新我心意 
+使我能像祢
+--- Chorus 
+祢是那陶匠 
+我是泥土
+模我塑造我 
+这是我恳求
 ***
 ---- Change My Heart, Oh God
 {"general":{"useMainSectionSettings":false,"presetChosen":"onsiteEnglishPreset"},"cover":{"main":{"coverTitleFontSize":60}}}
 # Change My Heart, Oh God
 --- Verse
 Change my heart, O God,
-Make it ever true;
+Make it ever true
 Change my heart, O God,
-May I be like you.
+May I be like you
 --- Chorus
 You are the Potter,
-I am the clay;
+I am the clay
 Mold me and make me,
-This is what I pray.
---- code 
-Change my heart, O God,
-Make it ever true;
-Change my heart O God,
-may I be like you.
+This is what I pray
 ***
