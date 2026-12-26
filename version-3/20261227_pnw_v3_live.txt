@@ -32,42 +32,26 @@
 圣哉圣哉圣哉 圣哉圣哉圣哉
 暴风雨中 单单仰望祢
 荣耀荣耀荣耀 荣耀荣耀荣耀
-祢的荣美无人能及
+祢的荣美 无人能及
 圣哉圣哉圣哉 圣哉圣哉圣哉
 荣耀光中 单单仰望祢
 ***
----- 更新我心意 Change My Heart, O God
+---- 更新我心意 Change My Heart, O God (Regular version) 
 # 更新我心意 ## Change My Heart, O God
---- Verse 1
-更新我心意 使它永真诚
+--- Verse
 更新我心意 使我能像祢
-更新我心意 使它永真诚
 更新我心意 使我能像祢
---- Chorus
+--- Chorus 
 祢是那陶匠 我是泥土
-陶我塑造我 这是我恳求
---- Verse 2
-求主鉴察 知道我的心思
-求救主试炼 知道我意念
-一切私欲 贪恋 自义 骄傲
-如今全降服主 求主同住
---- Chorus
-祢是那陶匠 我是泥土
-陶我塑造我 这是我恳求
---- Ending
-更新我心意 使它永真诚
-更新我心意 使我能像祢
+模我塑造我 这是我恳求
 ***
 ---- Change My Heart, Oh God
 {"general":{"useMainSectionSettings":false,"presetChosen":"liveEnglishPreset"}}
 # Change My Heart, Oh God
 --- Verse
-Change my heart, O God, Make it ever true;
-Change my heart, O God, May I be like you.
+Change my heart, O God, Make it ever true
+Change my heart, O God, May I be like you
 --- Chorus
-You are the Potter, I am the clay;
-Mold me and make me, This is what I pray.
---- code 
-Change my heart, O God, Make it ever true;
-Change my heart O God, may I be like you.
+You are the Potter, I am the clay
+Mold me and make me, This is what I pray
 ***
